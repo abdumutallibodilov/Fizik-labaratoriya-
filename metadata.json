@@ -1,0 +1,8 @@
+{
+  "name": "Fizika Laboratoriyasi",
+  "description": "Gravitatsiya, to'qnashuvlar, mayatnik, prujina va harakat qonunlarini brauzerda jonli sinab ko'rish uchun interaktiv virtual fizika laboratoriyasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
